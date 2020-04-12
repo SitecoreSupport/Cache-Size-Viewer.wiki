@@ -1,6 +1,5 @@
-# Sitecore Cache Size Viewer
-
-The simple tool that allows inspecting the utilization of Sitecore caches and their sizes configuration.
+## Description
+**Sitecore Cache Size Viewer** is the simple tool that allows inspecting the utilization of Sitecore caches and their sizes configuration.
 
 ## Compatibility
 * Sitecore 8.2.x
